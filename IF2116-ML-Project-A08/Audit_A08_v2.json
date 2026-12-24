@@ -1,0 +1,129 @@
+{
+  "kernel": "ipykernel InProcessKernelManager, fresh process",
+  "cells": 27,
+  "code": 13,
+  "errors": 0,
+  "stderr": 0,
+  "images": 5,
+  "html": 18,
+  "seconds": 70.9928092956543,
+  "sha256": "8aef09e5c598955326932cc0f86d31599bf20546246c023e3549362504efe59e",
+  "execution": [
+    {
+      "count": 1,
+      "outputs": 1,
+      "timestamps": {
+        "start": "2026-12-24T12:10:46.655573+00:00",
+        "end": "2026-12-24T12:10:47.873987+00:00"
+      }
+    },
+    {
+      "count": 2,
+      "outputs": 1,
+      "timestamps": {
+        "start": "2026-12-24T12:10:47.874333+00:00",
+        "end": "2026-12-24T12:10:56.329744+00:00"
+      }
+    },
+    {
+      "count": 3,
+      "outputs": 6,
+      "timestamps": {
+        "start": "2026-12-24T12:10:56.330058+00:00",
+        "end": "2026-12-24T12:10:56.561909+00:00"
+      }
+    },
+    {
+      "count": 4,
+      "outputs": 1,
+      "timestamps": {
+        "start": "2026-12-24T12:10:56.563074+00:00",
+        "end": "2026-12-24T12:11:00.083972+00:00"
+      }
+    },
+    {
+      "count": 5,
+      "outputs": 2,
+      "timestamps": {
+        "start": "2026-12-24T12:11:00.084298+00:00",
+        "end": "2026-12-24T12:11:01.296761+00:00"
+      }
+    },
+    {
+      "count": 6,
+      "outputs": 1,
+      "timestamps": {
+        "start": "2026-12-24T12:11:01.297276+00:00",
+        "end": "2026-12-24T12:11:04.671535+00:00"
+      }
+    },
+    {
+      "count": 7,
+      "outputs": 2,
+      "timestamps": {
+        "start": "2026-12-24T12:11:04.671913+00:00",
+        "end": "2026-12-24T12:11:06.289165+00:00"
+      }
+    },
+    {
+      "count": 8,
+      "outputs": 4,
+      "timestamps": {
+        "start": "2026-12-24T12:11:06.289663+00:00",
+        "end": "2026-12-24T12:11:23.389845+00:00"
+      }
+    },
+    {
+      "count": 9,
+      "outputs": 3,
+      "timestamps": {
+        "start": "2026-12-24T12:11:23.390888+00:00",
+        "end": "2026-12-24T12:11:50.773486+00:00"
+      }
+    },
+    {
+      "count": 10,
+      "outputs": 1,
+      "timestamps": {
+        "start": "2026-12-24T12:11:50.774155+00:00",
+        "end": "2026-12-24T12:11:53.179349+00:00"
+      }
+    },
+    {
+      "count": 11,
+      "outputs": 4,
+      "timestamps": {
+        "start": "2026-12-24T12:11:53.179777+00:00",
+        "end": "2026-12-24T12:11:53.299902+00:00"
+      }
+    },
+    {
+      "count": 12,
+      "outputs": 3,
+      "timestamps": {
+        "start": "2026-12-24T12:11:53.300629+00:00",
+        "end": "2026-12-24T12:11:56.275230+00:00"
+      }
+    },
+    {
+      "count": 13,
+      "outputs": 1,
+      "timestamps": {
+        "start": "2026-12-24T12:11:56.276096+00:00",
+        "end": "2026-12-24T12:11:57.086673+00:00"
+      }
+    }
+  ],
+  "shared_profiles": 0,
+  "prediction_sha256": "2846d77a15108f5c84ce4f20f572a780db9ff1f0dbe600e2316e5cfa1f8970c0",
+  "repeat_identical": [
+    "prediksi.csv",
+    "uji.csv",
+    "model_config.json",
+    "robust.csv"
+  ],
+  "pdf_pages": 13,
+  "tables": 11,
+  "figures": 5,
+  "scope": "Rekonstruksi UCI, bukan audit berkas lama"
+}
