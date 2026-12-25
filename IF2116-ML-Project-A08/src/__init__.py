@@ -1,1 +1,0 @@
-"""Utilitas eksperimen A08."""
