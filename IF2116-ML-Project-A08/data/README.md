@@ -1,0 +1,1 @@
+Sumber resmi https://archive.ics.uci.edu/static/public/222/bank+marketing.zip → bank.zip → bank-full.csv. Atribusi kepada Moro, Rita dan Cortez, UCI, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. CSV asli menggunakan titik koma. Model tidak memakai bank-additional-full.csv. SHA-256 dicatat di models/model_config.json.
