@@ -1,0 +1,12 @@
+fitur,tipe,unik,kosong,unknown
+age,int64,76,0,0
+job,object,12,0,243
+marital,object,3,0,0
+education,object,4,0,1493
+default,object,2,0,0
+balance,int64,6584,0,0
+housing,object,2,0,0
+loan,object,2,0,0
+pdays,int64,534,0,0
+previous,int64,40,0,0
+poutcome,object,4,0,29568
